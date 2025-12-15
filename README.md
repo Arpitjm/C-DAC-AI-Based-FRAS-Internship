@@ -1,7 +1,7 @@
 # WBL-202508
 
-## Project to store all data of wbl interns for Aug 2025 Batch
-## Each intern maintains their own branch for their project
+- Project to store all data of wbl interns for Aug 2025 Batch
+- Each intern maintains their own branch for their project
 
 
 ## Getting started
